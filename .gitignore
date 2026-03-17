@@ -1,0 +1,6 @@
+# Ignore OpenClaw system files and personal secrets
+*.json
+*.env
+__pycache__/
+*.pyc
+.DS_Store
