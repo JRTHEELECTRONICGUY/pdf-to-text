@@ -1,6 +1,15 @@
-# Ignore OpenClaw system files and personal secrets
-*.json
-*.env
+.memory/
+*.memory
+.env
+*.log
+*.jsonl
+.openclaw/
 __pycache__/
 *.pyc
+*.pyo
+.vscode/
+*.swp
 .DS_Store
+node_modules/
+dist/
+build/
